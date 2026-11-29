@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://liudmila-maksimova.com/blog/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/og.jpg</image:loc></image:image>
@@ -69,5 +69,13 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/cover-vygoranie-predprinimatelya.jpg</image:loc></image:image>
     <image:image><image:loc>https://liudmila-maksimova.com/images/slide-vygoranie-predprinimatelya.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/kak-otkryt-biznes-v-turtsii.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-kak-otkryt-biznes-v-turtsii.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-kak-otkryt-biznes-v-turtsii.jpg</image:loc></image:image>
   </url>
 </urlset>
