@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://liudmila-maksimova.com/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/og.jpg</image:loc></image:image>
@@ -141,5 +141,29 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/cover-nastavnik-dlya-predprinimatelya.jpg</image:loc></image:image>
     <image:image><image:loc>https://liudmila-maksimova.com/images/slide-nastavnik-dlya-predprinimatelya.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/sezonnyy-biznes.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-sezonnyy-biznes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-sezonnyy-biznes.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/biznes-onlayn-iz-lyuboy-strany.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-biznes-onlayn-iz-lyuboy-strany.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-biznes-onlayn-iz-lyuboy-strany.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/zhenskoe-predprinimatelstvo.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-zhenskoe-predprinimatelstvo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-zhenskoe-predprinimatelstvo.jpg</image:loc></image:image>
   </url>
 </urlset>
