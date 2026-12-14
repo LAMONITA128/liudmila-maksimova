@@ -705,6 +705,19 @@ p {
   color: var(--white);
 }
 
+/* Ссылка на статью под списком в тёмном блоке «Что за дело» */
+.business__more {
+  margin: 24px 0 0;
+}
+
+.business__more a {
+  color: var(--gold);
+}
+
+.business__more a:hover {
+  color: var(--white);
+}
+
 /* ---------- Галерея ---------- */
 
 .gallery {
