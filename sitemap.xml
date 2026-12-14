@@ -174,4 +174,12 @@
     <image:image><image:loc>https://liudmila-maksimova.com/images/cover-biznes-posle-50.jpg</image:loc></image:image>
     <image:image><image:loc>https://liudmila-maksimova.com/images/slide-biznes-posle-50.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/tseli-na-god-predprinimatelyu.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-tseli-na-god-predprinimatelyu.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-tseli-na-god-predprinimatelyu.jpg</image:loc></image:image>
+  </url>
 </urlset>
