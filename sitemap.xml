@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://liudmila-maksimova.com/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/og.jpg</image:loc></image:image>
@@ -181,5 +181,14 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/cover-tseli-na-god-predprinimatelyu.jpg</image:loc></image:image>
     <image:image><image:loc>https://liudmila-maksimova.com/images/slide-tseli-na-god-predprinimatelyu.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/lichnyy-brend-predprinimatelya.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-lichnyy-brend-predprinimatelya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/portrait-studio.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-lichnyy-brend-predprinimatelya.jpg</image:loc></image:image>
   </url>
 </urlset>

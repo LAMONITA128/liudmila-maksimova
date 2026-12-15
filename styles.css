@@ -371,12 +371,13 @@ p {
 
 .hero__ai {
   position: absolute;
-  left: 14px;
-  bottom: 14px;
-  background: rgba(15, 53, 84, 0.82);
-  color: var(--white);
-  font-size: 0.8125rem;
-  padding: 4px 12px;
+  left: 8px;
+  bottom: 8px;
+  background: rgba(15, 53, 84, 0.4);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.4375rem;
+  line-height: 1.4;
+  padding: 0 4px;
   border-radius: 999px;
 }
 
