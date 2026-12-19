@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://liudmila-maksimova.com/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/og.jpg</image:loc></image:image>
@@ -198,5 +198,29 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/cover-onlayn-vstrecha-s-klientom.jpg</image:loc></image:image>
     <image:image><image:loc>https://liudmila-maksimova.com/images/slide-onlayn-vstrecha-s-klientom.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/itogi-goda-predprinimatelya.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-itogi-goda-predprinimatelya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-itogi-goda-predprinimatelya.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/otdyh-predprinimatelya-v-prazdniki.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-otdyh-predprinimatelya-v-prazdniki.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-otdyh-predprinimatelya-v-prazdniki.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/obuchenie-predprinimatelya.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-obuchenie-predprinimatelya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-obuchenie-predprinimatelya.jpg</image:loc></image:image>
   </url>
 </urlset>
