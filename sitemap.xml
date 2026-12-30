@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://liudmila-maksimova.com/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/og.jpg</image:loc></image:image>
@@ -278,5 +278,29 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://liudmila-maksimova.com/images/cover-kak-napisat-staromu-znakomomu.jpg</image:loc></image:image>
     <image:image><image:loc>https://liudmila-maksimova.com/images/slide-kak-napisat-staromu-znakomomu.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/planirovanie-rabochego-dnya.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-planirovanie-rabochego-dnya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-planirovanie-rabochego-dnya.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/kak-otvetit-na-negativnyy-otzyv.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-kak-otvetit-na-negativnyy-otzyv.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-kak-otvetit-na-negativnyy-otzyv.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://liudmila-maksimova.com/blog/kak-soobshchit-o-povyshenii-tsen.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/cover-kak-soobshchit-o-povyshenii-tsen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://liudmila-maksimova.com/images/slide-kak-soobshchit-o-povyshenii-tsen.jpg</image:loc></image:image>
   </url>
 </urlset>
